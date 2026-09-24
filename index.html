@@ -1,66 +1,207 @@
-# Puzzler Privacy Policy
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Puzzler Privacy Policy</title>
+<meta name="description" content="Privacy policy for Puzzler, the retro puzzle collection by Leronvolo. The game stores all gameplay data only on your device.">
+<style>
+:root {
+  --plate-dark: #16092e;
+  --plate-mid: #241040;
+  --grid-line: rgba(124, 92, 255, 0.14);
+  --text: #e8e2f5;
+  --text-dim: #b8aecf;
+  --cyan: #9ee8ff;
+  --purple: #7c5cff;
+  --pink: #ff4fd8;
+  --green: #4dd6a0;
+}
 
-*Last updated: 2026-09-13. Owner: Leronvolo. This page's public URL is
-tracked in `docs/PLAY_CONSOLE_SETUP.md` (section 7) — publish this text
-unchanged there.*
+* { margin: 0; padding: 0; box-sizing: border-box; }
 
-Puzzler ("the game") is made by Leronvolo. This policy explains what the
-game does with data, in plain language.
+html { scroll-behavior: smooth; }
 
-## What the game stores on your device
+body {
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+  background: linear-gradient(180deg, var(--plate-dark) 0%, var(--plate-mid) 100%);
+  background-attachment: fixed;
+  color: var(--text);
+  line-height: 1.7;
+  min-height: 100vh;
+}
 
-All of your gameplay data lives **only on your device**:
+.scanlines {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background: repeating-linear-gradient(
+    0deg,
+    transparent 0px,
+    transparent 3px,
+    rgba(0, 0, 0, 0.12) 3px,
+    rgba(0, 0, 0, 0.12) 4px
+  );
+  z-index: 2;
+}
 
-- Best scores and game history
-- Achievement progress and unlock dates
-- Daily-challenge results and streaks
-- Settings (audio, input, theme) and the display name you may type in the
-  profile screen
+.page {
+  position: relative;
+  z-index: 1;
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 3rem 1.25rem 4rem;
+}
 
-Uninstalling the game removes all of this. The game transmits none of it to
-us — we have no servers.
+header { text-align: center; margin-bottom: 3.5rem; }
 
-## Google Play Games (optional)
+h1 {
+  font-size: clamp(1.9rem, 6vw, 2.9rem);
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  line-height: 1.2;
+  background: linear-gradient(180deg, #ffffff 0%, var(--cyan) 45%, var(--purple) 62%, #ffffff 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 32px rgba(124, 92, 255, 0.35);
+}
 
-If you choose to sign in with Google Play Games, Google — not the game's
-developer — operates the connection. When you are signed in:
+.updated {
+  margin-top: 0.9rem;
+  font-family: Consolas, "Cascadia Mono", monospace;
+  font-size: 0.85rem;
+  color: var(--cyan);
+  opacity: 0.85;
+  letter-spacing: 0.08em;
+}
 
-- Your scores are submitted to Google Play leaderboards, and your
-  achievements are recorded in your Play Games profile, under your Google
-  account.
-- Leaderboard screens show the display names of other players, as provided
-  by Google Play Games. The game does not access profile photos or contact
-  lists, and does not store any other player's data.
-- Sign-in is entirely optional: every feature works offline and nothing is
-  gated behind it. You can disconnect the game from your Play Games profile
-  at any time via the Play Games app / Google account settings.
+.updated::before { content: "// "; color: var(--purple); }
 
-## What we do not do
+section {
+  background: rgba(22, 9, 46, 0.55);
+  border: 1px solid var(--grid-line);
+  border-radius: 12px;
+  padding: 1.6rem 1.75rem;
+  margin-bottom: 1.4rem;
+}
 
-- No advertising or ad SDKs.
-- No in-app purchases.
-- No analytics or crash-reporting SDKs.
-- No location access.
-- No data collection, sharing, or selling by the developer.
+h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--cyan);
+  margin-bottom: 0.8rem;
+  letter-spacing: 0.03em;
+}
 
-## Children
+h2::before { content: "> "; color: var(--purple); font-weight: 800; }
 
-The game is not directed at children under 13 and does not knowingly collect
-any data from them.
+p { margin-bottom: 0.9rem; }
+p:last-child { margin-bottom: 0; }
 
-## Deletion
+ul { margin: 0 0 0.9rem 1.4rem; }
+ul:last-child { margin-bottom: 0; }
 
-- On-device data: uninstall the game.
-- Google Play Games data (scores, achievements): delete via your Play Games
-  profile settings (Google → Play Games → profile → delete Play Games data),
-  or by deleting your Google account's Play Games activity.
+li { margin-bottom: 0.45rem; }
+li:last-child { margin-bottom: 0; }
+li::marker { color: var(--purple); }
 
-## Changes
+strong { color: var(--cyan); font-weight: 700; }
 
-If the game ever adds features that change this policy (for example cloud
-saves), the policy will be updated here before those features ship.
+a { color: var(--cyan); text-decoration-color: var(--purple); }
+a:hover { color: #ffffff; }
 
-## Contact
+footer {
+  text-align: center;
+  margin-top: 3rem;
+  font-family: Consolas, "Cascadia Mono", monospace;
+  font-size: 0.85rem;
+  color: var(--text-dim);
+  letter-spacing: 0.06em;
+}
 
-TBD — contact email pending; see `docs/PLAY_CONSOLE_SETUP.md` (owner:
-Leronvolo).
+footer .accent-pink { color: var(--pink); }
+footer .accent-green { color: var(--green); }
+
+@media (max-width: 480px) {
+  .page { padding: 2rem 1rem 3rem; }
+  section { padding: 1.25rem 1.1rem; }
+}
+</style>
+</head>
+<body>
+<div class="scanlines" aria-hidden="true"></div>
+<div class="page">
+
+<header>
+  <h1>Puzzler Privacy Policy</h1>
+  <p class="updated">LAST UPDATED: 2026-09-13</p>
+</header>
+
+<section>
+  <p>Puzzler ("the game") is made by Leronvolo. This policy explains what the game does with data, in plain language.</p>
+</section>
+
+<section>
+  <h2>What the game stores on your device</h2>
+  <p>All of your gameplay data lives <strong>only on your device</strong>:</p>
+  <ul>
+    <li>Best scores and game history</li>
+    <li>Achievement progress and unlock dates</li>
+    <li>Daily-challenge results and streaks</li>
+    <li>Settings (audio, input, theme) and the display name you may type in the profile screen</li>
+  </ul>
+  <p>Uninstalling the game removes all of this. The game transmits none of it to us — we have no servers.</p>
+</section>
+
+<section>
+  <h2>Google Play Games (optional)</h2>
+  <p>If you choose to sign in with Google Play Games, Google — not the game's developer — operates the connection. When you are signed in:</p>
+  <ul>
+    <li>Your scores are submitted to Google Play leaderboards, and your achievements are recorded in your Play Games profile, under your Google account.</li>
+    <li>Leaderboard screens show the display names of other players, as provided by Google Play Games. The game does not access profile photos or contact lists, and does not store any other player's data.</li>
+    <li>Sign-in is entirely optional: every feature works offline and nothing is gated behind it. You can disconnect the game from your Play Games profile at any time via the Play Games app / Google account settings.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>What we do not do</h2>
+  <ul>
+    <li>No advertising or ad SDKs.</li>
+    <li>No in-app purchases.</li>
+    <li>No analytics or crash-reporting SDKs.</li>
+    <li>No location access.</li>
+    <li>No data collection, sharing, or selling by the developer.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Children</h2>
+  <p>The game is not directed at children under 13 and does not knowingly collect any data from them.</p>
+</section>
+
+<section>
+  <h2>Deletion</h2>
+  <ul>
+    <li>On-device data: uninstall the game.</li>
+    <li>Google Play Games data (scores, achievements): delete via your Play Games profile settings (Google → Play Games → profile → delete Play Games data), or by deleting your Google account's Play Games activity.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>Changes</h2>
+  <p>If the game ever adds features that change this policy (for example cloud saves), the policy will be updated here before those features ship.</p>
+</section>
+
+<section>
+  <h2>Contact</h2>
+  <p>Puzzler is made by Leronvolo. Contact details are listed on the game's Google Play store listing.</p>
+</section>
+
+<footer>
+  <span class="accent-pink">&#9632;</span> Puzzler is made by Leronvolo <span class="accent-green">&#9632;</span>
+</footer>
+
+</div>
+</body>
+</html>
