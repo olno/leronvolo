@@ -1,0 +1,2 @@
+# The list of games has the hashes of its pictures: git must not change them.
+*.png -text

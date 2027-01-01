@@ -1,0 +1,49 @@
+{
+  "version": 1,
+  "games": [
+    {
+      "id": "com.leronvolo.autoschmup",
+      "name": "Hullrunner",
+      "short": "The ship flies and fights by itself. You build it.",
+      "text": "A 16-bit style space shooter with the heart of an idle game. The ship dodges and fires on its own, and you spend what it earns on beams, missiles and drones.",
+      "banner": {
+        "file": "pictures/hullrunner-banner-793671c3.png",
+        "width": 1024,
+        "height": 500,
+        "bytes": 29516,
+        "sha256": "793671c393fb1ec858af89fc6c8f69bb6c561c99e0847d019b32fe9972ccddab"
+      },
+      "icon": {
+        "file": "pictures/hullrunner-icon-54d31312.png",
+        "width": 512,
+        "height": 512,
+        "bytes": 11007,
+        "sha256": "54d31312f7ad5510007e356c817f98e4a4ea4c4093b5eb34adbd8c7590559868"
+      },
+      "play": "https://play.google.com/store/apps/details?id=com.leronvolo.autoschmup",
+      "public": false
+    },
+    {
+      "id": "com.leronvolo.puzzler",
+      "name": "Puzzler",
+      "short": "14 puzzle and arcade classics in one neon arcade.",
+      "text": "Sudoku, Minesweeper, Nonogram, 2048 and ten more, in one retro-wave app. Pick a game, choose how hard it should be, and beat your best score.",
+      "banner": {
+        "file": "pictures/puzzler-banner-e1852f1f.png",
+        "width": 1024,
+        "height": 500,
+        "bytes": 58528,
+        "sha256": "e1852f1fbaf8324142d01357494d3cb4057a929bc62b2bfca6bc9b1360abe86b"
+      },
+      "icon": {
+        "file": "pictures/puzzler-icon-9f4e6323.png",
+        "width": 512,
+        "height": 512,
+        "bytes": 3524,
+        "sha256": "9f4e632349ba71a4d29935345b33c8bf7ab31fb2a66e0f93255c972f626fb511"
+      },
+      "play": "https://play.google.com/store/apps/details?id=com.leronvolo.puzzler",
+      "public": false
+    }
+  ]
+}

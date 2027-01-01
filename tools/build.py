@@ -1,10 +1,11 @@
-"""Builds the pages from site/*.json. Needs only Python.
+"""Builds the pages, and the list that the games fetch, from site/*.json. Needs only Python.
 
 python tools/build.py            writes the pages
 python tools/build.py --check    writes nothing, fails if a page is out of date
 python tools/build.py --news <file> --out <folder>   a preview with other news in another folder
 """
 import argparse
+import hashlib
 import json
 import re
 import shutil
@@ -13,10 +14,12 @@ from datetime import date
 from html import escape
 from pathlib import Path
 
+sys.dont_write_bytecode = True
+from check_games import PICTURES, PLAY, image_size
+
 ROOT = Path(__file__).resolve().parent.parent
 # The privacy policies. The games and Google Play link to them: they are never built, moved or changed here.
 POLICIES = {"hullrunner/index.html", "puzzler/index.html"}
-PLAY = "https://play.google.com/store/apps/details?id="
 LATEST = 5
 LAZY = ' loading="lazy"'
 
@@ -49,8 +52,10 @@ def check_games(games):
             fail(f"{name}: there is no privacy policy at {game['policy']}")
         if not game["trailer"].startswith("https://www.youtube.com/watch?v="):
             fail(f"{name}: the trailer is not an address on YouTube")
-        if game["public"] and not (game["play"] or "").startswith(PLAY):
-            fail(f"{name}: a public game needs its Google Play address in \"play\"")
+        if not game.get("package"):
+            fail(f"{name}: \"package\" is missing, the name of the game's Android package")
+        if game["public"] and game["play"] != PLAY + game["package"]:
+            fail(f"{name}: a public game needs its Google Play address in \"play\": {PLAY}{game['package']}")
 
 
 def check_news(news, games):
@@ -259,6 +264,31 @@ def feed(site, games, news):
 """
 
 
+def list_picture(game, kind):
+    files = list((ROOT / "games" / "pictures").glob(f"{game['slug']}-{kind}-*"))
+    if len(files) != 1:
+        fail(f"{game['slug']}: games/pictures/ has {len(files)} pictures for the {kind}, run tools/game_pictures.py")
+    data = files[0].read_bytes()
+    size = image_size(data)
+    if not size:
+        fail(f"{files[0].name} is not a PNG or JPEG")
+    return {"file": f"pictures/{files[0].name}", "width": size[1], "height": size[2], "bytes": len(data), "sha256": hashlib.sha256(data).hexdigest()}
+
+
+def games_list(games):
+    """The list that installed games read. Never change the meaning of a field, see README.md."""
+    content = {"version": 1, "games": [{
+        "id": game["package"],
+        "name": game["name"],
+        "short": game["short"],
+        "text": game["about"],
+        **{kind: list_picture(game, kind) for kind in PICTURES},
+        "play": PLAY + game["package"],
+        "public": game["public"],
+    } for game in games.values()]}
+    return json.dumps(content, indent=2, ensure_ascii=False) + "\n"
+
+
 def main():
     options = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     options.add_argument("--check", action="store_true")
@@ -274,7 +304,7 @@ def main():
     if options.news.resolve() != ROOT / "site" / "news.json" and out == ROOT:
         fail("other news needs --out, or the preview would replace the site")
 
-    pages = {"index.html": home_page(site, games, news), "news/index.html": news_page(site, games, news), "feed.xml": feed(site, games, news)}
+    pages = {"index.html": home_page(site, games, news), "news/index.html": news_page(site, games, news), "feed.xml": feed(site, games, news), "games/games.json": games_list(games)}
     for game in games.values():
         pages[f"games/{game['slug']}/index.html"] = game_page(site, games, news, game)
     if POLICIES & pages.keys():
@@ -288,6 +318,7 @@ def main():
         return
     if out != ROOT:
         shutil.copytree(ROOT / "assets", out / "assets", dirs_exist_ok=True)
+        shutil.copytree(ROOT / "games" / "pictures", out / "games" / "pictures", dirs_exist_ok=True)
         for policy in POLICIES:
             (out / policy).parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / policy, out / policy)

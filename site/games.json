@@ -1,6 +1,7 @@
 [
   {
     "slug": "hullrunner",
+    "package": "com.leronvolo.autoschmup",
     "name": "Hullrunner",
     "full_name": "Hullrunner: Auto Schmup",
     "short": "The ship flies and fights by itself. You build it.",
@@ -38,6 +39,7 @@
   },
   {
     "slug": "puzzler",
+    "package": "com.leronvolo.puzzler",
     "name": "Puzzler",
     "full_name": "Puzzler",
     "short": "14 puzzle and arcade classics in one neon arcade.",
