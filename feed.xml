@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Built by tools/build.py from site/*.json. Do not edit. -->
+<feed xmlns="http://www.w3.org/2005/Atom">
+  <id>tag:olno.github.io,2026:leronvolo/news</id>
+  <title>LERONVOLO news</title>
+  <author><name>LERONVOLO</name></author>
+  <updated>2026-12-31T00:00:00Z</updated>
+  <link href="https://olno.github.io/leronvolo/"/>
+  <link rel="self" href="https://olno.github.io/leronvolo/feed.xml"/>
+</feed>

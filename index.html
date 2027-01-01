@@ -1,146 +1,54 @@
 <!DOCTYPE html>
+<!-- Built by tools/build.py from site/*.json. Do not edit. -->
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>LERONVOLO</title>
-<meta name="description" content="Games by LERONVOLO: Hullrunner and Puzzler.">
-<style>
-:root {
-  --plate-dark: #16092e;
-  --plate-mid: #241040;
-  --grid-line: rgba(124, 92, 255, 0.14);
-  --text: #e8e2f5;
-  --text-dim: #b8aecf;
-  --cyan: #9ee8ff;
-  --purple: #7c5cff;
-  --pink: #ff4fd8;
-  --green: #4dd6a0;
-}
-
-* { margin: 0; padding: 0; box-sizing: border-box; }
-
-html { scroll-behavior: smooth; }
-
-body {
-  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
-  background: linear-gradient(180deg, var(--plate-dark) 0%, var(--plate-mid) 100%);
-  background-attachment: fixed;
-  color: var(--text);
-  line-height: 1.7;
-  min-height: 100vh;
-}
-
-.scanlines {
-  position: fixed;
-  inset: 0;
-  pointer-events: none;
-  background: repeating-linear-gradient(
-    0deg,
-    transparent 0px,
-    transparent 3px,
-    rgba(0, 0, 0, 0.12) 3px,
-    rgba(0, 0, 0, 0.12) 4px
-  );
-  z-index: 2;
-}
-
-.page {
-  position: relative;
-  z-index: 1;
-  max-width: 46rem;
-  margin: 0 auto;
-  padding: 3rem 1.25rem 4rem;
-}
-
-header { text-align: center; margin-bottom: 3.5rem; }
-
-h1 {
-  font-size: clamp(1.9rem, 6vw, 2.9rem);
-  font-weight: 800;
-  letter-spacing: 0.02em;
-  line-height: 1.2;
-  background: linear-gradient(180deg, #ffffff 0%, var(--cyan) 45%, var(--purple) 62%, #ffffff 100%);
-  -webkit-background-clip: text;
-  background-clip: text;
-  -webkit-text-fill-color: transparent;
-  text-shadow: 0 0 32px rgba(124, 92, 255, 0.35);
-}
-
-.updated {
-  margin-top: 0.9rem;
-  font-family: Consolas, "Cascadia Mono", monospace;
-  font-size: 0.85rem;
-  color: var(--cyan);
-  opacity: 0.85;
-  letter-spacing: 0.08em;
-}
-
-.updated::before { content: "// "; color: var(--purple); }
-
-section {
-  background: rgba(22, 9, 46, 0.55);
-  border: 1px solid var(--grid-line);
-  border-radius: 12px;
-  padding: 1.6rem 1.75rem;
-  margin-bottom: 1.4rem;
-}
-
-h2 {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--cyan);
-  margin-bottom: 0.8rem;
-  letter-spacing: 0.03em;
-}
-
-h2::before { content: "> "; color: var(--purple); font-weight: 800; }
-
-p { margin-bottom: 0.9rem; }
-p:last-child { margin-bottom: 0; }
-
-ul { margin: 0 0 0.9rem 1.4rem; }
-ul:last-child { margin-bottom: 0; }
-
-li { margin-bottom: 0.45rem; }
-li:last-child { margin-bottom: 0; }
-li::marker { color: var(--purple); }
-
-strong { color: var(--cyan); font-weight: 700; }
-
-a { color: var(--cyan); text-decoration-color: var(--purple); }
-a:hover { color: #ffffff; }
-
-footer {
-  text-align: center;
-  margin-top: 3rem;
-  font-family: Consolas, "Cascadia Mono", monospace;
-  font-size: 0.85rem;
-  color: var(--text-dim);
-  letter-spacing: 0.06em;
-}
-
-footer .accent-pink { color: var(--pink); }
-footer .accent-green { color: var(--green); }
-
-@media (max-width: 480px) {
-  .page { padding: 2rem 1rem 3rem; }
-  section { padding: 1.25rem 1.1rem; }
-}
-
-main { text-align: center; }
-main p { margin-bottom: 1.5rem; }
-main a { color: var(--cyan); }
-</style>
+<title>LERONVOLO: Hullrunner and Puzzler</title>
+<meta name="description" content="LERONVOLO makes Hullrunner, a space shooter that flies itself, and Puzzler, 14 puzzle and arcade classics in one app.">
+<meta name="theme-color" content="#16092e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="LERONVOLO: Hullrunner and Puzzler">
+<meta property="og:description" content="LERONVOLO makes Hullrunner, a space shooter that flies itself, and Puzzler, 14 puzzle and arcade classics in one app.">
+<meta property="og:url" content="https://olno.github.io/leronvolo/">
+<meta property="og:image" content="https://olno.github.io/leronvolo/assets/hullrunner/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="alternate" type="application/atom+xml" title="LERONVOLO news" href="feed.xml">
 </head>
 <body>
-<div class="scanlines" aria-hidden="true"></div>
-<div class="page">
-<header><h1>LERONVOLO</h1></header>
-<main>
-  <p><strong>Hullrunner: Auto Schmup</strong><br><a href="hullrunner/">Privacy policy</a></p>
-  <p><strong>Puzzler</strong><br><a href="puzzler/">Privacy policy</a></p>
-</main>
+<a class="skip" href="#content">Skip to the content</a>
+<header class="hero">
+<nav class="menu" aria-label="Site"><ul><li><a href="games/hullrunner/">Hullrunner</a></li><li><a href="games/puzzler/">Puzzler</a></li><li><a href="news/">News</a></li></ul></nav>
+<h1><img src="assets/logo.svg" width="720" height="140" alt="LERONVOLO"></h1>
+</header>
+<main id="content">
+<section class="band latest empty" aria-labelledby="news"><h2 id="news">News</h2>
+<p class="none">No releases yet. News about both games will be here.</p>
+</section>
+<section class="band" aria-labelledby="games"><h2 id="games">Games</h2>
+<div class="games">
+<article class="game hullrunner">
+<a href="games/hullrunner/" tabindex="-1" aria-hidden="true"><img src="assets/hullrunner/banner.webp" width="1024" height="500" alt=""></a>
+<h3><a href="games/hullrunner/">Hullrunner: Auto Schmup</a></h3>
+<p>A 16-bit style space shooter with the heart of an idle game. The ship dodges and fires on its own, and you spend what it earns on beams, missiles and drones.</p>
+<p class="soon">Coming to Google Play</p>
+<p class="links"><a href="games/hullrunner/">About Hullrunner</a> <a href="hullrunner/">Privacy policy<span class="hidden"> of Hullrunner</span></a></p>
+</article>
+<article class="game puzzler">
+<a href="games/puzzler/" tabindex="-1" aria-hidden="true"><img src="assets/puzzler/banner.webp" width="1024" height="500" alt=""></a>
+<h3><a href="games/puzzler/">Puzzler</a></h3>
+<p>Sudoku, Minesweeper, Nonogram, 2048 and ten more, in one retro-wave app. Pick a game, choose how hard it should be, and beat your best score.</p>
+<p class="soon">Coming to Google Play</p>
+<p class="links"><a href="games/puzzler/">About Puzzler</a> <a href="puzzler/">Privacy policy<span class="hidden"> of Puzzler</span></a></p>
+</article>
 </div>
+</section>
+</main>
+<footer class="band">
+<ul><li><a href="hullrunner/">Privacy policy of Hullrunner</a></li><li><a href="puzzler/">Privacy policy of Puzzler</a></li><li><a href="feed.xml">News feed (Atom)</a></li></ul>
+<p>LERONVOLO. Google Play is a trademark of Google LLC.</p>
+</footer>
 </body>
 </html>

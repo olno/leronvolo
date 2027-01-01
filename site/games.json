@@ -1,0 +1,72 @@
+[
+  {
+    "slug": "hullrunner",
+    "name": "Hullrunner",
+    "full_name": "Hullrunner: Auto Schmup",
+    "short": "The ship flies and fights by itself. You build it.",
+    "about": "A 16-bit style space shooter with the heart of an idle game. The ship dodges and fires on its own, and you spend what it earns on beams, missiles and drones.",
+    "text": [
+      "Your ship flies itself. It dodges, it shoots, it goes down in flames, and it goes straight back in. Your job is to make it unstoppable.",
+      "Watch the autopilot thread its way through wrecked stations, living caves and solar fire, or put a finger on the screen and take over whenever you like. Let go, and the ship flies on."
+    ],
+    "features": [
+      ["100 levels in 10 zones", "Debris fields, a graveyard of ships, the rim of a sun, an ice comet and more. After level 100 the game goes on, and later laps bring new rules."],
+      ["41 boss fights", "Shoot off the armour, silence the turrets, break the core. You have 30 seconds."],
+      ["Build your ship", "6 beams, homing missiles, missiles that follow the walls, up to 4 drones and 6 power-ups."],
+      ["It earns while you are away", "The ship keeps collecting credits. And when you hit a wall, Reboot: start over with permanently more power and credits."],
+      ["Something new to do", "Daily missions, weekend events, and seasons through the year."],
+      ["Google Play Games, if you like", "32 achievements, three leaderboards and cloud save. You can play without signing in."]
+    ],
+    "facts": "For Android phones and tablets. No ads. Optional in-app purchases: credits, and looks for your ship, shots, portrait and frame.",
+    "banner": ["banner.webp", 1024, 500, "Hullrunner: Auto Schmup. A small blue ship fires at a huge armoured spacecraft."],
+    "preview": "preview.png",
+    "pictures": [
+      ["1.webp", 540, 960, "It flies itself: the ship fights a round station core, with the upgrades below."],
+      ["2.webp", 540, 960, "41 boss fights: laser beams sweep the screen in front of a red boss."],
+      ["3.webp", 540, 960, "6 beams, one ship: a fan of shots flies towards two turrets."],
+      ["4.webp", 540, 960, "Build your ship: the weapons tab with six beams and two kinds of missile."],
+      ["5.webp", 540, 960, "10 zones, 100 levels: an upward flight between walls of rock and solar fire."],
+      ["6.webp", 540, 960, "Drop the bomb: a ring of light spreads from the ship in a blue ice cave."],
+      ["7.webp", 540, 960, "It earns while you are away: the welcome back message with the credits earned."],
+      ["8.webp", 540, 960, "Reboot, return stronger: the choice between more power, balanced and more credits."]
+    ],
+    "trailer": "https://www.youtube.com/watch?v=Fks1l15gryw",
+    "trailer_picture": ["trailer.webp", 960, 540],
+    "policy": "hullrunner/",
+    "public": false,
+    "play": null
+  },
+  {
+    "slug": "puzzler",
+    "name": "Puzzler",
+    "full_name": "Puzzler",
+    "short": "14 puzzle and arcade classics in one neon arcade.",
+    "about": "Sudoku, Minesweeper, Nonogram, 2048 and ten more, in one retro-wave app. Pick a game, choose how hard it should be, and beat your best score.",
+    "text": [
+      "Slide into the 80s. Puzzler is a retro-wave puzzle cabinet: a spinning carousel of 14 neon-glowing classics, ready to play one after another.",
+      "Sudoku, PuzzleDoku, Shikaku, Minesweeper, 2048, Nonogram, Lights Out, Flow, Bubble Popper, Brick Breaker, Memory Match and Tower of Hanoi, and two arcade classics: falling blocks, and a paddle and ball."
+    ],
+    "features": [
+      ["Easy, medium or hard", "Every game has three levels of difficulty."],
+      ["A daily challenge", "One new challenge every day, and a streak to keep."],
+      ["Best scores and statistics", "Play time, win rates and streaks, so there is always a reason to play one more."],
+      ["Google Play Games, if you like", "Global leaderboards and achievements. Every game can be played without signing in."],
+      ["Hints when you are stuck", "In Sudoku, Nonogram and four other logic puzzles."],
+      ["Original soundtrack", "Retro-wave music to play along to."]
+    ],
+    "facts": "For Android phones and tablets. No ads.",
+    "banner": ["banner.webp", 1024, 500, "Puzzler, 14 games in 1, in glowing blocks on purple."],
+    "preview": "preview.png",
+    "pictures": [
+      ["1.webp", 540, 960, "The start screen: daily challenge, leaderboards, statistics and games."],
+      ["2.webp", 540, 960, "The carousel: Sudoku, its rules in one sentence and the choice of difficulty."],
+      ["3.webp", 540, 960, "A game of Sudoku, with buttons for a hint and for notes."],
+      ["4.webp", 540, 960, "A game of 2048 that has just begun."]
+    ],
+    "trailer": "https://www.youtube.com/watch?v=DF06yhlElFQ",
+    "trailer_picture": ["trailer.webp", 960, 540],
+    "policy": "puzzler/",
+    "public": false,
+    "play": null
+  }
+]
