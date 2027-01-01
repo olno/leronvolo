@@ -60,8 +60,8 @@
     "pictures": [
       ["1.webp", 540, 960, "The start screen: daily challenge, leaderboards, statistics and games."],
       ["2.webp", 540, 960, "The carousel: Sudoku, its rules in one sentence and the choice of difficulty."],
-      ["3.webp", 540, 960, "A game of Sudoku, with buttons for a hint and for notes."],
-      ["4.webp", 540, 960, "A game of 2048 that has just begun."]
+      ["3.webp", 540, 960, "A game of 2048 with a tile of 512."],
+      ["4.webp", 540, 960, "A game of Minesweeper, half solved, with flags on the mines."]
     ],
     "trailer": "https://www.youtube.com/watch?v=DF06yhlElFQ",
     "trailer_picture": ["trailer.webp", 960, 540],
