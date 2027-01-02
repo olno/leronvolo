@@ -31,7 +31,7 @@
       ["7.webp", 540, 960, "It earns while you are away: the welcome back message with the credits earned."],
       ["8.webp", 540, 960, "Reboot, return stronger: the choice between more power, balanced and more credits."]
     ],
-    "trailer": "https://www.youtube.com/watch?v=Fks1l15gryw",
+    "trailer": "https://www.youtube.com/watch?v=ltYKrh9dAvU",
     "trailer_picture": ["trailer.webp", 960, 540],
     "policy": "hullrunner/",
     "public": false,
@@ -65,7 +65,7 @@
       ["3.webp", 540, 960, "A game of 2048 with a tile of 512."],
       ["4.webp", 540, 960, "A game of Minesweeper, half solved, with flags on the mines."]
     ],
-    "trailer": "https://www.youtube.com/watch?v=DF06yhlElFQ",
+    "trailer": "https://www.youtube.com/watch?v=fm3ZvArnXjk",
     "trailer_picture": ["trailer.webp", 960, 540],
     "policy": "puzzler/",
     "public": false,
